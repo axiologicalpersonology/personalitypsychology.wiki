@@ -112,7 +112,7 @@ https://github.com/axiologicalpersonology/personalitypsychology.git
 
 
 
-      <td style="text-align: center; vertical-align: middle; width: 102px; font-weight: bold;"><a target="_blank" href="2010_1/index.html">2010 (1)</a></td>
+      <td style="text-align: center; vertical-align: middle; width: 102px; font-weight: bold;"><a target="_blank" href="2010_1/index.html">[2010 (1)](http://ps.pu.if.ua/2010_1/index.html)</a></td>
 
 
 
@@ -144,7 +144,7 @@ https://github.com/axiologicalpersonology/personalitypsychology.git
 
 
 
-      <td style="text-align: center; width: 102px; font-weight: bold;"><a target="_blank" href="2011_2/index.html">2011 (2)</a></td>
+      <td style="text-align: center; width: 102px; font-weight: bold;"><a target="_blank" href="2011_2/index.html">[2011 (2)](http://ps.pu.if.ua/2011_2/index.html)</a></td>
 
 
 
@@ -176,7 +176,7 @@ https://github.com/axiologicalpersonology/personalitypsychology.git
 
 
 
-      <td style="text-align: center; width: 102px; font-weight: bold; height: 30px;"><a target="_blank" href="2012_3/Index.html">2012 (3)</a></td>
+      <td style="text-align: center; width: 102px; font-weight: bold; height: 30px;"><a target="_blank" href="2012_3/Index.html">[2012 (3)](http://ps.pu.if.ua/2012_3/Index.html)</a></td>
 
 
 
@@ -208,7 +208,7 @@ https://github.com/axiologicalpersonology/personalitypsychology.git
 
 
 
-      <td style="text-align: center; font-weight: bold; height: 30px; width: 100px;"><a target="_blank" href="2013_4/Index.html">2013 (4)</a></td>
+      <td style="text-align: center; font-weight: bold; height: 30px; width: 100px;"><a target="_blank" href="2013_4/Index.html">[2013 (4)](http://ps.pu.if.ua/2013_4/Index.html)</a></td>
 
 
 
@@ -240,7 +240,7 @@ https://github.com/axiologicalpersonology/personalitypsychology.git
 
 
 
-      <td style="text-align: center; width: 102px; font-weight: bold; height: 30px;"><a target="_blank" href="2014_5/2014_5/index.html">2014 (5)</a></td>
+      <td style="text-align: center; width: 102px; font-weight: bold; height: 30px;"><a target="_blank" href="2014_5/2014_5/index.html">[2014 (5)](http://ps.pu.if.ua/2014_5/2014_5/index.html)</a></td>
 
 
 
