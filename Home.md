@@ -44,7 +44,7 @@
 
 
 
-<h1 class="blue" align="center">Науково-дослідний центр "Психологія розвитку особистості"</h1>
+<h1 class="blue" align="center">[Науково-дослідний центр "Психологія розвитку особистості"](http://ps.pu.if.ua/)"</h1>
 
 
 <p class="hat2" align="center"><a href="http://www.pu.if.ua/depart/PedagogicalPsychology/ua/" target="_blank" title="kaf"><strong>кафедра педагогічної та вікової психології</strong></a></p>
