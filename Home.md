@@ -112,7 +112,7 @@ https://github.com/axiologicalpersonology/personalitypsychology.git
 
 
 
-      <td style="text-align: center; vertical-align: middle; width: 102px; font-weight: bold;"><a target="_blank" http://ps.pu.if.ua/2010_1/index.html">[2010 (1)]</a></td>
+      <td style="text-align: center; vertical-align: middle; width: 102px; font-weight: bold;"><a target="_blank" http://ps.pu.if.ua/2010_1/index.html">[2010_1]</a></td>
 
 
 
